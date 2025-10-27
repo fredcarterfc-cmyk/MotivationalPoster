@@ -1,0 +1,41 @@
+ @font-face {
+        font-family:'Libre-Baskerville';
+        src: url(./Libre_Baskerville/LibreBaskerville-Bold.ttf);
+    }
+    body{
+    background-color: black;
+    color: white;
+   
+}
+
+.holder{
+    margin-top: 200px;
+    font-family: 'Libre-Baskerville',serif;
+}
+
+.imbox{
+    width: 1000px;
+    height: 667px;
+    border: 5px white solid;
+    margin: 0 auto;
+    
+}
+.chatbox{
+    width: 810px;
+    height: 300px;
+    margin: 0 auto;
+    text-align: center;
+    
+}
+h1{
+    font-size: 70px;
+    font-family: 'Libre-Baskerville';
+    text-transform: uppercase;
+}
+h3{
+    font-size: 25px;
+    font-family: inherit;
+    text-transform: capitalize;
+    font-family: 'Libre-baskerville';
+    
+}
